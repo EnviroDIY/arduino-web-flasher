@@ -9,7 +9,7 @@ function App() {
     { name: "Arduino Uno", value: "uno", tested: false },
     { name: "Arduino Mega", value: "mega", tested: false },
     { name: "Arduino ADK", value: "adk", tested: false },
-    { name: "Arduino Nano", value: "nano", tested: true },
+    { name: "Arduino Nano", value: "nano", tested: false },
     { name: "Arduino Nano (with new bootloader)", value: "nano (new bootloader)", tested: false },
     { name: "SparkFun Pro Micro	", value: "sf-pro-micro", tested: false },
 
@@ -29,7 +29,7 @@ function App() {
   const [uploadStatusMsg, updateUploadStatusMsg] = useState("");
   const [browserSupported, updateBrowserSupported] = useState(true);
   const [infoBoardSelectHover, setInfoBoardSelectHover] = useState(false);
-  const [monitorBaudRate, setMonitorBaudRate] = useState(115200);
+  const [monitorBaudRate, setMonitorBaudRate] = useState(57600);
   const [monitorStatus, setMonitorStatus] = useState("disconnected");
   const [monitorOutput, setMonitorOutput] = useState("");
   const [monitorError, setMonitorError] = useState("");
@@ -289,7 +289,7 @@ function App() {
                   onMouseEnter={() => setInfoBoardSelectHover(true)} onMouseLeave={() => setInfoBoardSelectHover(false)}
                   onFocus={() => setInfoBoardSelectHover(true)} onBlur={() => setInfoBoardSelectHover(false)}
                   onClick={() => setInfoBoardSelectHover(value => !value)}>ⓘ</button>
-                {infoBoardSelectHover && <span role="tooltip" className="ed-tooltip">Boards with a checkmark have been verified by the community. Compatibility is not guaranteed for all boards.</span>}
+                {infoBoardSelectHover && <span role="tooltip" className="ed-tooltip">Boards with a checkmark have been verified by EnviroDIY. Compatibility is not guaranteed for all boards.</span>}
               </div>
               <select id="boardType" value={board} onChange={event => updateBoard(event.target.value)}>{BoardOptions}</select>
             </div>
