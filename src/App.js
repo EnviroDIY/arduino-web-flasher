@@ -11,19 +11,7 @@ function App() {
     { name: "Arduino ADK", value: "adk", tested: false },
     { name: "Arduino Nano", value: "nano", tested: true },
     { name: "Arduino Nano (with new bootloader)", value: "nano (new bootloader)", tested: false },
-    { name: "Arduino Lilypad USB", value: "lilypad-usb", tested: false },
-    { name: "Arduino Yun", value: "yun", tested: false },
-    { name: "Arduino Esplora", value: "esplora", tested: false },
-    { name: "Tiny Circuits Tinyduino", value: "tinyduino", tested: false },
     { name: "SparkFun Pro Micro	", value: "sf-pro-micro", tested: false },
-    { name: "Qtechknow Qduino", value: "qduino", tested: false },
-    { name: "Pinoccio Scout", value: "pinoccio", tested: false },
-    { name: "Femtoduino IMUduino", value: "imuduino", tested: false },
-    { name: "Adafruit Feather 32u4 Basic Proto", value: "feather", tested: false },
-    { name: "Adafruit Circuit Playground", value: "circuit-playground-classic", tested: false },
-    { name: "BQ ZUM", value: "bqZum", tested: false },
-    { name: "BQ ZUM Core 2", value: "zumcore2", tested: false },
-    { name: "BQ ZUM Junior	", value: "zumjunior", tested: false },
 
   ];
 
